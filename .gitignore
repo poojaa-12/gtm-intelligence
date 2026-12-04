@@ -10,6 +10,7 @@ warehouse/ops.duckdb.wal
 warehouse/target/
 warehouse/dbt_packages/
 warehouse/logs/
+warehouse/.user.yml
 node_modules/
 app/dist/
 app/node_modules/
