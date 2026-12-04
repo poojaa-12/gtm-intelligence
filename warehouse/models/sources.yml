@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: gtm_raw
+    schema: raw
+    description: Synthetic source tables loaded from the seeded generator.
+    tables:
+      - name: accounts
+      - name: users
+      - name: events
+      - name: opportunities
+      - name: opportunity_stage_events
+      - name: subscriptions
+      - name: subscription_changes
+      - name: invoices
+      - name: expected_revenue_monthly
+        description: Independent MRR ledger. Used only by the reconciliation test.
+      - name: web_visits
+      - name: manifest_metrics
+      - name: pipeline_runs

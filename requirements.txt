@@ -1,0 +1,12 @@
+numpy
+pyarrow
+faker
+duckdb
+dbt-core==1.9.2
+dbt-duckdb==1.9.2
+fastapi
+uvicorn
+httpx
+pytest
+locust
+python-dateutil

@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "as_of_date": "2026-12-01",
+  "counts": {
+    "accounts": 10000,
+    "users": 50000,
+    "events_base": 1050000,
+    "events_duplicate_rows": 5000,
+    "events_total_rows": 1055000,
+    "events_late_rows": 2000,
+    "opportunities": 25000,
+    "subscriptions": 15000,
+    "subscription_changes": 30000,
+    "invoices": 100000,
+    "invoice_duplicate_extra_rows": 500,
+    "invoice_orphan_rows": 500,
+    "ledger_rows": 92223
+  }
+}

@@ -1,0 +1,17 @@
+# Copy to profiles.yml and fill BigQuery only when a GCP project exists.
+# The committed profiles.yml target is local DuckDB. Do not commit key files.
+gtm_intelligence:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: gtm.duckdb
+      threads: 4
+    bigquery:
+      type: bigquery
+      method: service-account
+      project: "{{ env_var('BIGQUERY_PROJECT') }}"
+      dataset: analytics
+      keyfile: "{{ env_var('BIGQUERY_KEYFILE') }}"
+      threads: 4
+      location: US

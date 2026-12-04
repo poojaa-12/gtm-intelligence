@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #08111f;
+  color: #e7eefc;
+}
+
+select, button, input {
+  font: inherit;
+}
